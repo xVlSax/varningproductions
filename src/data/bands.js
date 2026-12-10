@@ -460,6 +460,43 @@ const BAND_PROFILES = {
     bio: "Young Blades is a punk band from Montreal, Quebec, delivering a fierce mix of street punk, Oi!, and rock 'n' roll with equal parts grit and melody. Their latest album, Wreckage (2025), captures the band's evolution through driving rhythms, razor-sharp guitars, and anthemic singalongs that confront themes of struggle, resilience, loss, and standing together in the face of adversity. They remain rooted in the DIY spirit and working-class tradition of punk.",
   }),
   //-----Touring Bands----
+  hedonist: {
+    slug: 'hedonist',
+    name: 'Hedonist',
+    logoImage: '/images/events/upcoming/tours/hedonist/hedonist-logo.webp',
+    heroImage: '/images/events/upcoming/tours/hedonist/hedonist-picture.webp',
+    heroAlt: 'Hedonist band photo',
+    meta: ['OLD-SCHOOL DEATH METAL', 'CANADA'],
+    socials: [
+      { label: 'Instagram', icon: 'fa fa-instagram', href: 'https://www.instagram.com/hedonistdeathmetal' },
+      { label: 'Bandcamp', icon: 'fa fa-bandcamp', href: 'https://hedonistdeathmetal.bandcamp.com/' },
+      { label: 'YouTube', icon: 'fa fa-youtube', href: 'https://www.youtube.com/watch?v=7UCe8moCYDQ' },
+    ],
+    bio: [
+      'Hedonist delivers uncompromising old-school death metal inspired by Dismember, Entombed, Bolt Thrower and Grave, combined with the raw intensity and DIY spirit of crust punk.',
+      'Members also play in Canadian punk bands Bootlicker and White Collar, bringing an energetic live performance that connects with death metal and punk audiences.',
+      'Their debut full-length Scapulimancy was released through Southern Lord Records in August 2025.',
+    ],
+  },
+  'napalm-raid': {
+    slug: 'napalm-raid',
+    name: 'Napalm Raid',
+    logoImage: '/images/events/upcoming/tours/napalm-raid/napalmraid-logo.webp',
+    heroImage: '/images/events/upcoming/tours/napalm-raid/napalmraid-picture.webp',
+    heroAlt: 'Napalm Raid band photo',
+    meta: ['SCANDI-CRUST / D-BEAT PUNK', 'HALIFAX, CANADA'],
+    socials: [
+      { label: 'Facebook', icon: 'fa fa-facebook', href: 'https://www.facebook.com/NapalmRaid666' },
+      { label: 'Instagram', icon: 'fa fa-instagram', href: 'https://www.instagram.com/napalmraid_official' },
+      { label: 'Bandcamp', icon: 'fa fa-bandcamp', href: 'https://napalmraid.bandcamp.com/' },
+      { label: 'YouTube', icon: 'fa fa-youtube', href: 'https://www.youtube.com/user/raidcorpsenapalm' },
+    ],
+    bio: [
+      'Napalm Raid is a Canadian scandi-crust and d-beat punk band formed in 2008 in Halifax, Nova Scotia.',
+      'Influenced by the UK and Swedish punk scenes, their sound combines driving d-beat rhythms, heavily distorted guitars and harsh vocals in the spirit of Doom, Discharge and Anti-Cimex.',
+      'Rooted in a DIY ethic, the band has released demos, EPs, splits and albums including Mindless Nation and Wheel of War, and toured across North America, Europe and Japan.',
+    ],
+  },
   dhk: {
     slug: 'dhk',
     name: 'DHK',

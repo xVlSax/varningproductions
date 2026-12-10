@@ -26,7 +26,8 @@
             class="flyer-frame upcoming-tour-frame flyer-link"
             :to="{ name: 'Event Description', params: { slug: f.slug } }"
           >
-            <picture>
+            <img v-if="f.logo" :src="f.src" :alt="f.alt" loading="lazy" decoding="async" class="flyer-img upcoming-tour-img" />
+            <picture v-else>
               <source :srcset="f.src.replace(/\.(jpe?g|png|webp)$/i, '.avif')" type="image/avif" />
               <source :srcset="f.src.replace(/\.(jpe?g|png|webp)$/i, '.webp')" type="image/webp" />
               <img

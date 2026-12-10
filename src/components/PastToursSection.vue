@@ -61,6 +61,11 @@ export default {
     return {
       pastTourFlyers: [
         {
+          src: '/images/events/upcoming/tours/voltage/voltage-tour-poster.webp',
+          alt: 'voltage-tour',
+          bandSlug: 'voltage',
+        },
+        {
           src: '/images/events/upcoming/tours/languid/languid-tour-poster.webp',
           alt: 'langui-tour',
           bandSlug: 'languid',
