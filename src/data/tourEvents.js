@@ -44,8 +44,10 @@ const TOUR_DETAILS = {
     image: '/images/events/upcoming/tours/napalm-raid/napalmraid-tour-poster.webp',
     logo: '/images/events/upcoming/tours/napalm-raid/napalmraid-logo.webp',
     intro:
-      'Varning Productions is excited to bring Canadian scandi-crust and d-beat band Napalm Raid to Europe.',
-    paragraphs: ['Tour dates and cities are subject to confirmation. Flyers coming soon.'],
+      'VARNING PRODUCTIONS is super excited to announce its next European tour in April 2027 with our homies NAPALM RAID from Canada.',
+    paragraphs: [
+      'They will embark on this tour with a new full length LP co-released by AGIPUNK (Europe) & DESOLATE recs (USA). Support your International D.Y.I punk scene!',
+    ],
     routing: [
       { date: '01.04.2027', city: 'Hannover, Germany' },
       { date: '02.04.2027', city: 'Berlin, Germany' },
