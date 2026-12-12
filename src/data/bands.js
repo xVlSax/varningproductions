@@ -468,9 +468,21 @@ const BAND_PROFILES = {
     heroAlt: 'Hedonist band photo',
     meta: ['OLD-SCHOOL DEATH METAL', 'CANADA'],
     socials: [
-      { label: 'Instagram', icon: 'fa fa-instagram', href: 'https://www.instagram.com/hedonistdeathmetal' },
-      { label: 'Bandcamp', icon: 'fa fa-bandcamp', href: 'https://hedonistdeathmetal.bandcamp.com/' },
-      { label: 'YouTube', icon: 'fa fa-youtube', href: 'https://www.youtube.com/watch?v=7UCe8moCYDQ' },
+      {
+        label: 'Instagram',
+        icon: 'fa fa-instagram',
+        href: 'https://www.instagram.com/hedonistdeathmetal',
+      },
+      {
+        label: 'Bandcamp',
+        icon: 'fa fa-bandcamp',
+        href: 'https://hedonistdeathmetal.bandcamp.com/',
+      },
+      {
+        label: 'YouTube',
+        icon: 'fa fa-youtube',
+        href: 'https://www.youtube.com/watch?v=7UCe8moCYDQ',
+      },
     ],
     bio: [
       'Hedonist delivers uncompromising old-school death metal inspired by Dismember, Entombed, Bolt Thrower and Grave, combined with the raw intensity and DIY spirit of crust punk.',
@@ -487,14 +499,22 @@ const BAND_PROFILES = {
     meta: ['SCANDI-CRUST / D-BEAT PUNK', 'HALIFAX, CANADA'],
     socials: [
       { label: 'Facebook', icon: 'fa fa-facebook', href: 'https://www.facebook.com/NapalmRaid666' },
-      { label: 'Instagram', icon: 'fa fa-instagram', href: 'https://www.instagram.com/napalmraid_official' },
+      {
+        label: 'Instagram',
+        icon: 'fa fa-instagram',
+        href: 'https://www.instagram.com/napalmraid_official',
+      },
       { label: 'Bandcamp', icon: 'fa fa-bandcamp', href: 'https://napalmraid.bandcamp.com/' },
-      { label: 'YouTube', icon: 'fa fa-youtube', href: 'https://www.youtube.com/user/raidcorpsenapalm' },
+      {
+        label: 'YouTube',
+        icon: 'fa fa-youtube',
+        href: 'https://www.youtube.com/user/raidcorpsenapalm',
+      },
     ],
     bio: [
       'Napalm Raid is a Canadian scandi-crust and d-beat punk band formed in 2008 in Halifax, Nova Scotia.',
       'Influenced by the UK and Swedish punk scenes, their sound combines driving d-beat rhythms, heavily distorted guitars and harsh vocals in the spirit of Doom, Discharge and Anti-Cimex.',
-      'Rooted in a DIY ethic, the band has released demos, EPs, splits and albums including Mindless Nation and Wheel of War, and toured across North America, Europe and Japan.',
+      'Rooted in a DIY ethic, the band has released demos, EPs, splits and albums including Mindless Nation and Wheel of War, and toured across North America and Europe.',
     ],
   },
   dhk: {
