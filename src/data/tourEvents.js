@@ -52,7 +52,11 @@ const TOUR_DETAILS = {
       { date: '01.04.2027', city: 'Hannover, Germany' },
       { date: '02.04.2027', city: 'Berlin, Germany' },
       { date: '03.04.2027', city: 'Prague, Czechia' },
-      { date: '04.04.2027', city: 'Brno, Czechia' },
+      {
+        date: '04.04.2027',
+        city: 'Brno, Czechia',
+        flyer: '/images/events/upcoming/tours/napalm-raid/events/napalmraid-brno.webp',
+      },
       { date: '06.04.2027', city: 'Krakow, Poland' },
       { date: '07.04.2027', city: 'Warsaw, Poland' },
       { date: '08.04.2027', city: 'Gdansk, Poland' },
