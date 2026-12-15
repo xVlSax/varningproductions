@@ -35,7 +35,7 @@ const TOUR_DETAILS = {
         flyer: '/images/events/upcoming/tours/hedonist/events/hedonist-swr-show.webp',
       },
       { date: '04.05.2027', city: 'Burgos, SPAIN' },
-      { date: '05.05.2027', city: 'Bilbao, BASQUE COUNTRY' },
+      { date: '05.05.2027', city: 'Bilbao, EUSKADI' },
     ],
     footnoteParts: [
       { type: 'text', text: 'Check more about ' },
