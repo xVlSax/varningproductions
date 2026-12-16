@@ -58,7 +58,11 @@ const TOUR_DETAILS = {
     routing: [
       { date: '01.04.2027', city: 'Hannover, Germany' },
       { date: '02.04.2027', city: 'Berlin, Germany' },
-      { date: '03.04.2027', city: 'Prague, Czechia' },
+      {
+        date: '03.04.2027',
+        city: 'Prague, Czechia',
+        flyer: '/images/events/upcoming/tours/napalm-raid/events/napalmraid-praha.webp',
+      },
       {
         date: '04.04.2027',
         city: 'Brno, Czechia',
@@ -67,7 +71,11 @@ const TOUR_DETAILS = {
       { date: '06.04.2027', city: 'Krakow, Poland' },
       { date: '07.04.2027', city: 'Warsaw, Poland' },
       { date: '08.04.2027', city: 'Gdynia, Poland' },
-      { date: '09.04.2027', city: 'Poznan, Poland' },
+      {
+        date: '09.04.2027',
+        city: 'Poznan, Poland',
+        flyer: '/images/events/upcoming/tours/napalm-raid/events/napalmraid-poznan.webp',
+      },
       { date: '10.04.2027', city: 'Wroclaw, Poland' },
       { date: '11.04.2027', city: 'Leipzig, Germany' },
     ],
